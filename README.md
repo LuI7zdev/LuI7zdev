@@ -13,7 +13,7 @@
 <a href="https://www.instagram.com/lui7z_codm">
   <img src="https://img.shields.io/badge/Instagram-lui7z__codm-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-<a href="www.linkedin.com/in/luiz-assunção-bb10a7348](https://www.linkedin.com/in/luiz-assun%C3%A7%C3%A3o-bb10a7348/">
+<a href="https://www.linkedin.com/in/luiz-assun%C3%A7%C3%A3o-bb10a7348/">
   <img src="https://img.shields.io/badge/LinkedIn-Luiz%20Assun%C3%A7%C3%A3o-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
 

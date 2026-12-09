@@ -10,10 +10,12 @@
 
 <br>
 
-<a href="https://github.com/LuI7zdev">
-  <img src="https://img.shields.io/badge/GitHub-LuI7zdev-100000?style=for-the-badge&logo=github&logoColor=white" />
+<a href="https://www.instagram.com/lui7z_codm">
+  <img src="https://img.shields.io/badge/Instagram-lui7z__codm-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
-<img src="https://img.shields.io/badge/Manaus-Amazonas-0969DA?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<a href="https://www.linkedin.com/in/luiz-assun%C3%A7%C3%A3o-bb10a7348/">
+  <img src="https://img.shields.io/badge/LinkedIn-Luiz%20Assun%C3%A7%C3%A3o-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
@@ -21,11 +23,9 @@
 
 ## Sobre mim
 
-Sou Luiz Assunção, desenvolvedor autodidata de Manaus. Minha formação em programação foi construída por conta própria, com foco em desenvolvimento web e projetos práticos.
+Sou Luiz Assunção, desenvolvedor autodidata. Minha formação em programação foi construída por conta própria, com foco em desenvolvimento web e projetos práticos.
 
 Meu interesse principal é front-end, principalmente JavaScript e React. Também trabalho com Python, Django e PostgreSQL para entender melhor como uma aplicação funciona de ponta a ponta.
-
-Busco minha primeira oportunidade como desenvolvedor júnior.
 
 ---
 

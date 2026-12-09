@@ -29,7 +29,7 @@ Meu interesse principal é front-end, principalmente JavaScript e React. Também
 
 ---
 
-## Tecnologias que eu uso
+## Minhas Stacks
 
 <div align="center">
 
